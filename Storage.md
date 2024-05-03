@@ -13,6 +13,10 @@ If you want to add more methods to the file, make sure to adjust the StorageData
 # Setting username
 Storage.SetUsername("Banana");
 
+# Music volume
+Storage.SetMusicVolume(0.5f);
+Storage.GetMusicVolume();
+
 # Adding a highscore
-Storage.AddToTopFiveHighscore(Storage.GetUsername() + ":" + score.ToString())
+Storage.AddToTopFiveHighscore(Storage.GetUsername() + ":" + score.ToString());
 ```
