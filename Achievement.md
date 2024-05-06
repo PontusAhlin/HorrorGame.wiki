@@ -16,7 +16,7 @@ protected int     MaxProgress;    // Maximum Progress of the achievement (Progre
 private string    SpritePath;     // Full sprite path.
 ```
 
-"Progress" and "MaxProgress" are used to add support for non-binary achievements. "Index" has to be unique and **should** match the filename, but it doesn't have to.
+"Progress" and "MaxProgress" are used to add support for non-binary achievements. "Index" has to be unique and **should** match the filename to easier understand how that specific achievement maps to the progress stored in the Storage class.
 
 ## Storage Class
 
