@@ -30,3 +30,23 @@ Storage.GetAchievement(0);
 ```
 
 The method Storage.SetAchievementProgress/2 is used for keeping track of the progress of more complex achievements. Such as "Survive 10 times".
+
+## Creating A New Achievement
+
+When creating a new achievement, follow these steps:
+
+1. Create a new class file called "Achievement[Index number].cs" in the achievement-folder.
+2. The content of the files should look something likes this:
+```
+public class AchievementZero : AchievementAbstract {
+    public AchievementZero() {
+        Index = 0;
+        Title = "Master Escapist";
+        Description = "Escape 10 times.";
+        MaxProgress = 10;
+        SetSpritePath("Assets/Resources/Images/baseline_person_white_icon");
+    }
+}
+```
+3. Add an empty game object inside the "Script" object in the achievement scene and map it to the new script.
+4. Increase the number of achievements to store in the JSON file by going to Storage.cs and adjusting StorageData class.
