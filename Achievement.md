@@ -1,5 +1,3 @@
-# Archievement
-
 Achievements are stored in two locations: first in their own unique classes (containing title, description, and unique logic), as well as in the Storage class keeping track of what achievements have been reached. The developer does however not need to interact directly with the Storage class as this goes via the Achievement's own class.
 
 ## Achievement Classes
@@ -15,6 +13,7 @@ private string  description;    // Description of the achievement.
 private bool    isAchieved;     // If the achievement is archived or not.
 private int     progress;       // Progress of the achievement.
 private int     maxProgress;    // Maximum progress of the achievement (progress = maxProgress -> archived).
+private Sprite  icon;           // Icon of the achievement.
 ```
 
 "progress" and "maxProgress" are used to add support for non-binary achievements.
