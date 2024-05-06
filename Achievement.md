@@ -2,23 +2,21 @@ Achievements are stored in two locations: first in their own unique classes (con
 
 ## Achievement Classes
 
-Each achievement uses the achievement interface declared in AchievementInterface.cs which holds a set of variables and methods. It sets a foundation for how each achievement class should be constructed but leaves room for more complex progress (session-based).
+Each achievement uses the achievement abstract declared in AchievementAbstract.cs which holds a set of variables and methods. It sets a foundation for how each achievement class should be constructed but leaves room for more complex progress (session-based).
 
 An achievement has the following main variables:
 
 ```
-    protected int     Index;          // Index of the achievement (must be unique).
-    protected string  Title;          // Title of the achievement.
-    protected string  Description;    // Description of the achievement.
-    protected bool    IsAchieved;     // If the achievement is archived or not.
-    protected int     Progress;       // Progress of the achievement.
-    protected int     MaxProgress;    // Maximum Progress of the achievement (Progress = MaxProgress -> archived).
-    protected string  SpritePath;     // Full sprite path.
+protected int     Index;          // Index of the achievement (must be unique).
+protected string  Title;          // Title of the achievement.
+protected string  Description;    // Description of the achievement.
+protected bool    IsAchieved;     // If the achievement is archived or not.
+protected int     Progress;       // Progress of the achievement.
+protected int     MaxProgress;    // Maximum Progress of the achievement (Progress = MaxProgress -> archived).
+private string    SpritePath;     // Full sprite path.
 ```
 
-"progress" and "maxProgress" are used to add support for non-binary achievements.
-
-Where index 
+"Progress" and "MaxProgress" are used to add support for non-binary achievements. "Index" has to be unique and **should** match the filename, but it doesn't have to.
 
 ## Storage Class
 
