@@ -4,7 +4,7 @@ Achievements are stored in two locations: first in their own unique classes (con
 
 ## Achievement Classes
 
-Each achievement uses the achievement interface declared in AchievementInterface.cs which holds a set of variables and methods.
+Each achievement uses the achievement interface declared in AchievementInterface.cs which holds a set of variables and methods. It sets a foundation for how each achievement class should be constructed, but leaves room for more complex progress (session-based).
 
 An achievement has the following main variables:
 
