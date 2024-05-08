@@ -8,7 +8,7 @@ The VR camera (left from the template) is attached to a prefab called "Character
 
 ## Movement
 
-The movement is carried out by a script called "PlayerMovement" which is connected to the player camera that's being rotated through VR. It takes the camera rotation around the Y-axis and rotates the player in this direction. Then upon clicking the movement button, a script moves the player object in Y-direction at a given speed. The code for this is fairly straightforward and makes use of Euler Angles and vectors.
+The movement is carried out by a script called "PlayerMovement" which is connected to the player camera that's being rotated through VR. It takes the camera rotation around the Y-axis and rotates the player in this direction. To move touch the screen to access the Joystick. The joystick UI is made by using a premade joystick pack found here: "https://assetstore.unity.com/packages/tools/input-management/joystick-pack-107631".The functionality for moving using the joystick lives in the "PlayerMovement" script using the MovePlayer() and JoystickPlayerSpeed(int speedDivision) scripts. They check where you point using the joystick and then determines what speed the player should move.
 
 *Note that the player has a Capsule Collider component to add collisions and a Rigidbody component to add gravity.*
 
